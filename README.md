@@ -1,11 +1,13 @@
 # P1 - Aanbu Khaireni base map and ward data package
 Base map and GIS data package data for ward planning in Aanbu Khaireni Rural Municipality, Tanahun
 
+![Base map of Aanbu Khaireni](maps/P1A3.png)
+
 ## Deliverables
 
 | File | What it is |
 |---|---|
-| `P1_base_map_A3.pdf` / `.png` | A3 base map (300 dpi): wards, roads by class, rivers, buildings, schools, health facilities, ward table, inset of the Ward 3 bazaar |
+| `P1 A3.pdf` / `.png` | A3 base map (300 dpi): wards, roads by class, rivers, buildings, schools, health facilities, ward table, inset of the Ward 3 bazaar |
 | `Anbukhaireni_Boundary.gpkg` | All layers in one GeoPackage, EPSG:32645 |
 | `ward_stats_final.csv` | Key numbers per ward |
 
